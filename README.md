@@ -2,13 +2,12 @@
   <img src="assets/banner.svg" alt="muiz — cybersecurity + AI, Fedora KDE, local LLMs" width="100%">
 </p>
 
-Informatics student, Universitas Budi Luhur. I build real apps, then learn to defend them.
+Informatics student at Universitas Budi Luhur, Indonesia.
+I build apps people actually use, and I'm learning cybersecurity + AI to keep them safe.
 
-```yaml
-focus:      cybersecurity + AI · detection engineering
-daily:      Fedora KDE Plasma · Qwen offline (~8 tok/s)
-open_to:    IT project / software / cybersecurity internships
-```
+- 🌱 Currently learning detection engineering and local LLMs
+- 🐧 Daily driver: Fedora KDE Plasma, with Qwen running offline on my laptop
+- 💼 Open to IT project, software, and cybersecurity internships
 
 | Project | |
 |---|---|
