@@ -33,7 +33,7 @@
 
 <br>
 
-| Project | |
+| Project | What it is |
 |---|---|
 | 🛡️ [ssh-login-attack-detection](https://github.com/fathmuiz/ssh-login-attack-detection) | K-NN/SVM on 628k SSH login rows, anonymized sample included |
 | 🏸 [badminton-hub-platform](https://github.com/fathmuiz/badminton-hub-platform) | Court booking platform 🚧 not released yet |
