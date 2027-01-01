@@ -29,7 +29,7 @@
 
 <br>
 
-### 🌙 Selected work
+### Selected work
 
 <br>
 
@@ -46,7 +46,7 @@
 
 <br>
 
-### ✨ Stack
+### Stack
 
 <br>
 
@@ -54,4 +54,4 @@ Python · Java · PHP · TypeScript · scikit-learn · Spring Boot · Laravel ·
 
 <br>
 
-> 🌙 Ship the runnable thing, not the slide deck.
+> Ship the runnable thing, not the slide deck.
