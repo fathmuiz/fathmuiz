@@ -13,7 +13,7 @@ I build apps people actually use, and I'm learning cybersecurity + AI to keep th
 |---|---|
 | 🛡️ [ssh-login-attack-detection](https://github.com/fathmuiz/ssh-login-attack-detection) | K-NN/SVM on 628k SSH login rows, anonymized sample included |
 | 🏸 [badminton-hub-platform](https://github.com/fathmuiz/badminton-hub-platform) | Court booking, live at [lebahbadminton.my.id](https://lebahbadminton.my.id) |
-| 🧾 [owner-POS](https://github.com/fathmuiz/owner-POS) | Offline-first POS for AyamGepukPortal |
+| 🧾 [owner-POS](https://github.com/fathmuiz/owner-POS) | Offline-first POS for AyamGepukPortal 🚧 in progress |
 | 🐧 [dotfiles](https://github.com/fathmuiz/dotfiles) | Fedora KDE, colors follow the wallpaper live |
 
 **Stack:** Python · Java · PHP · TypeScript · scikit-learn · Spring Boot · Laravel · React Native · Linux
