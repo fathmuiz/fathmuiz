@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="fathmuiz_ — cybersecurity + AI, Fedora KDE, local LLMs" width="100%">
+  <img src="assets/banner.svg" alt="Daeby — cybersecurity + AI, Fedora KDE, local LLMs" width="100%">
 </p>
 
 <br>
