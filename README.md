@@ -4,17 +4,24 @@
 
 <br>
 
-Informatics student at Universitas Budi Luhur, Indonesia.
-
-I build apps people actually use, and I'm learning cybersecurity + AI to keep them safe.
-
-<br>
-
-- 🌱 Currently learning detection engineering and local LLMs
-
-- 🐧 Daily driver: Fedora KDE Plasma, with Qwen running offline on my laptop
-
-- 💼 Open to IT project, software, and cybersecurity internships
+<table>
+  <tr>
+    <td><code>study</code></td>
+    <td>Informatics, Universitas Budi Luhur, Indonesia</td>
+  </tr>
+  <tr>
+    <td><code>focus</code></td>
+    <td>cybersecurity + AI, detection engineering</td>
+  </tr>
+  <tr>
+    <td><code>daily</code></td>
+    <td>Fedora KDE Plasma · Qwen running offline</td>
+  </tr>
+  <tr>
+    <td><code>status</code></td>
+    <td>open to IT project, software, and cybersecurity internships</td>
+  </tr>
+</table>
 
 <br>
 
